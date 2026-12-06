@@ -1,0 +1,25 @@
+<img src="assets/scrapboard.png" width="72" alt="Scrapboard logo">
+
+# Scrapboard
+
+Scrapboard is a native, local-first Windows whiteboard built with Rust and egui. Arrange notes, checklists, images, links, and sketches on a canvas that works offline.
+
+[Download the Windows x64 beta](https://github.com/botstack-ai/scrapboard-beta/releases) · [Beta 6 release notes](https://github.com/botstack-ai/scrapboard-beta/releases/tag/v1.0.0-beta.6)
+
+## What's in Beta 6
+
+- **Desktop canvas.** Frameless notes and images, a built-in calculator, and freehand drawing. Press **Ctrl+V** on the canvas to paste text, a web link, or an image as a card.
+- **English and German.** Choose **EN** or **DE** in the sidebar. Use **Alt+Shift+S** to bring Scrapboard forward or minimize it while it runs.
+- **Local AI access.** Enable **AI Access** on individual boards. Register the executable with a trusted Model Context Protocol (MCP) client as a stdio server with the argument `--mcp`, equivalent to running `scrapboard.exe --mcp`. The client can read supported board contents and edit notes and links on enabled boards. The server communicates through standard input and output.
+- **Mobile LAN companion.** Turn on **Mobile** in the desktop toolbar, scan the QR code on a phone or tablet on the same Wi-Fi, and enter the six-digit PIN. Read boards, check off items, and capture notes, links, and photos. Mobile access starts off. It uses unencrypted HTTP, so use it on a trusted network.
+- **Local storage.** New images are stored as compressed PNGs and deduplicated using SHA-256. Back up boards and images as a ZIP from the **Backup** menu.
+
+## Quick start
+
+1. Download `scrapboard-1.0.0-beta.6-windows-x64.zip` from the release's **Assets** and extract it.
+2. Run `scrapboard.exe`. The portable beta requires no installer or account.
+3. Explore the sample board or create your own. The ZIP includes the user guide and icons.
+
+The beta executable is unsigned, so Windows SmartScreen may show a warning.
+
+[Third-party licenses](THIRD-PARTY-LICENSES.txt)
