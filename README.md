@@ -4,11 +4,12 @@
 
 Scrapboard is a native, local-first Windows whiteboard built with Rust and egui. Arrange notes, checklists, images, links, and sketches on a canvas that works offline.
 
-[Download the Windows x64 beta](https://github.com/botstack-ai/scrapboard-beta/releases) · [Beta 7 release notes](https://github.com/botstack-ai/scrapboard-beta/releases/tag/v1.0.0-beta.7)
+[Download the Windows x64 beta](https://github.com/botstack-ai/scrapboard-beta/releases) · [Beta 8 release notes](https://github.com/botstack-ai/scrapboard-beta/releases/tag/v1.0.0-beta.8)
 
-## What's in Beta 7
+## What's in Beta 8
 
-- **Settings.** Cloud Sync, Mobile, and the canvas background pattern are now in one menu.
+- **Board sharing.** Export an editable .scrapboard file or a PNG with the Scrapboard logo and project address. Import shared boards as copies.
+- **Settings.** Cloud Sync, Mobile, and the canvas background pattern are in one menu.
 - **Desktop canvas.** Compact frameless link cards and ruled frameless notes, plus frameless images, a built-in calculator, and freehand drawing. Press **Ctrl+V** on the canvas to paste text, a web link, or an image as a card.
 - **English and German.** Choose **EN** or **DE** in the sidebar. Use **Alt+Shift+S** to bring Scrapboard forward or minimize it while it runs.
 - **Local AI access.** Enable **AI Access** on individual boards. Register the executable with a trusted Model Context Protocol (MCP) client as a stdio server with the argument `--mcp`, equivalent to running `scrapboard.exe --mcp`. The client can read supported board contents and edit notes and links on enabled boards. The server communicates through standard input and output.
@@ -17,7 +18,7 @@ Scrapboard is a native, local-first Windows whiteboard built with Rust and egui.
 
 ## Quick start
 
-1. Download `scrapboard-1.0.0-beta.7-windows-x64.zip` from the release's **Assets** and extract it.
+1. Download `scrapboard-1.0.0-beta.8-windows-x64.zip` from the release's **Assets** and extract it.
 2. Run `scrapboard.exe`. The portable beta requires no installer or account.
 3. Explore the sample board or create your own. The ZIP includes the user guide and icons.
 
